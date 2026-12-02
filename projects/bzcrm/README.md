@@ -20,7 +20,7 @@ You may use Copilot, Teams Copilot, Claude, or another agent with the needed acc
 
 ## Start here 
 
-### 1. Add the two skill files to your AI app
+### 1. Download the two skill files
 
 Download these 2 files:
 
