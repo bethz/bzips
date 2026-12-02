@@ -4,7 +4,7 @@ bzCRM packages BZ's personal CRM workflow for coworkers and friends. It does mor
 
 It is part of a number of projects that I find useful. BZCRM is the first of several projects in [BZiPS home](https://github.com/bethz/bzips).
 
-**Status: Draft skills available.** There are two skills included, one for ingesting data and one for asking about your data once it has been ingests. 
+**Status: Draft skills available.** There are two skills included, one for ingesting data and one for asking about your data once it has been ingested. T
 
 ## More than a contact list
 
@@ -22,14 +22,14 @@ You may use Copilot, Teams Copilot, Claude, or another agent with the needed acc
 
 ### 1. Download the two skill files
 
-Download these 2 files:
+Download these 2 files and note where you stored them:
 
 - [Import skill (`bzcrm-ingest`)](skills/bzcrm-ingest/SKILL.md)
 - [Ask skill (`bzcrm-query`)](skills/bzcrm-query/SKILL.md)
 
 ## 2. Ask your agent
 
-Ask your local agent (Copilot, Claude, etc):
+Ask your local agent (Copilot, Claude, etc) [note: be sure to note where you put bzcrm-ingest and bzcrm-query files]
 
     Create two skills from these two files: `bzcrm-ingest` and `bzcrm-query`. Use them for all bzCRM requests in this chat and when I ask about bzCRM.
 
