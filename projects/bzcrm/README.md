@@ -31,9 +31,9 @@ Download these 2 files:
 
 Ask your local agent (Copilot, Claude, etc):
 
-```
-Create two skills from these two files: `bzcrm-ingest` and `bzcrm-query`. Use them for all bzCRM requests in this chat and when I ask about bzCRM.
-```
+
+    Create two skills from these two files: `bzcrm-ingest` and `bzcrm-query`. Use them for all bzCRM requests in this chat and when I ask about bzCRM.
+
 
 ### 3. Run a quick import test (7 complete days)
 
