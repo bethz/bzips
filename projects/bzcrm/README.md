@@ -1,8 +1,10 @@
 # bzCRM
 
-bzCRM packages BZCOWCRM's existing personal CRM workflow for coworkers and friends. It does more than just capture the contact info, it uses AI to turn Outlook email and selected Teams activity into linked notes about people, shared projects, and follow-ups. 
+bzCRM packages BZ's personal CRM workflow for coworkers and friends. It does more than just capture the contact info, it uses AI to turn Outlook email and selected Teams activity into linked notes about people, shared projects, and follow-ups in user friendly txt files as part of a knowledge graph.
 
-**Status: Draft skills available.** The shared Import and Ask instructions are ready to try. Live imports and each agent's access still need testing.
+It is part of a number of projects that I find useful. BZCRM is the first of several projects in [BZiPS home](https://github.com/bethz/bzips).
+
+**Status: Draft skills available.** There are two skills included, one for ingesting data and one for asking about your data once it has been ingests. 
 
 ## More than a contact list
 
@@ -14,79 +16,66 @@ bzCRM packages BZCOWCRM's existing personal CRM workflow for coworkers and frien
 
 ## Simple setup
 
-You may use Copilot, Teams Copilot, Claude, or another agent with the needed access to Outlook and/or Teams. The agent must be able to read your chosen sources and save files on your local storage (laptop, etc). The skills do not add missing access, you will need to fix those.
+You may use Copilot, Teams Copilot, Claude, or another agent with the needed access to Outlook and/or Teams. The skills do not add missing access to Outlook, Teams, etc, you will need to fix those. it stores some txt files on your laptop or OneDrive or elsewhere.
 
 ## Start here 
 
-You do not need to edit code. A "vault" is just your notes folder.
-
 ### 1. Add the two skill files to your AI app
 
-Open these files:
+Download these 2 files:
 
 - [Import skill (`bzcrm-ingest`)](skills/bzcrm-ingest/SKILL.md)
 - [Ask skill (`bzcrm-query`)](skills/bzcrm-query/SKILL.md)
 
-Then do one of these:
+## 2. Ask your agent
 
-1. If your app supports skills, add both files as skills.
-2. If your app does not support skills, copy/paste each file into your chat before you run bzCRM.
-3. If your app supports attachments, attach both `SKILL.md` files.
+Ask your local agent (Copilot, Claude, etc):
 
-Simple instruction you can paste:
+'''Create two skills from these two files: `bzcrm-ingest` and `bzcrm-query`. Use them for all bzCRM requests in this chat and when I ask about bzCRM.
 
-> Create two skills from these two files: `bzcrm-ingest` and `bzcrm-query`. Use them for all bzCRM requests in this chat.
 
-### 2. Check access before importing
+### 3. Run a quick import test (7 complete days)
 
-Copy this request:
+Once step 2 has completed suggessfully:
+'''Run a quick bzCRM test to check that everything needed is connected. Read the past seven complete days of Outlook and Teams activity. Save the notes and show the results for my review.
 
-> Use the bzCRM Import instructions. Do not import yet. Can you read my Outlook and Teams activity? Can you save and reopen notes and a date log in my own folder?
-
-The agent must confirm both source access and file-save access.  
-If it cannot save files, do not start the import.
-
-### 3. Run the quick test (7 complete days)
-
-Copy this request:
-
-> Run a quick bzCRM test to check that everything needed is connected. Read the past seven complete days of Outlook and Teams activity. Save the notes and show the results for my review.
-
-Answer its setup questions (mailbox, Teams scope, timezone, and notes folder).
+Answer any setup questions from the agent such as mailbox, Teams scope, timezone, and notes folder.
 
 ### 4. Review the saved results
 
-Copy this request:
+Ask the agent:
 
-> Show the test results and anything missing.
+'''Show the test results and anything missing.
 
-Then run the Ask check:
+Then ask the agent:
 
-> Use my bzCRM notes from the quick test. Show up to three people I worked with, what we worked on, and any open follow-ups. Link to the notes.
+'''Use my bzCRM notes from the quick test. Show up to three people I worked with, what we worked on, and any open follow-ups. Link to the notes.
 
-Check names, projects, and links. Tell the agent what to fix.
+Then you should check names, projects, and links. Tell the agent if there is anything to fix.
 
 ### 5. Add older history after you approve the test
 
-Copy this request:
+Then tell the agent:
 
-> I approve the test. Add the last three months. Show the dates and wait for my approval before you start.
+'''I approve the test. Add the last three months of data. Ingest week by week. Show the dates and wait for my approval before you start.
+
+Note to user: I ingested 10 years of data and the key is to say week by week so the server doesn't overload.
 
 ### 6. Keep it updated later
 
-Copy this request:
+You can create an automation to update on a regular basis or you can do it manually by saying this:
 
-> Can you ingest for bzCRM since the last time we ran?
+'''Can you ingest for bzCRM since the last time we ran?
 
-To check date coverage:
+To check date coverage, you can ask:
 
-> What dates have we ingested for bzCRM?
+'''What dates have we ingested for bzCRM?
 
 The log is saved in `00-Dashboard/ingestion-log.md`.
 
 ## What prompts are included?
 
-These are requests for the **draft skills**. A prompt is simply a request you type or paste into your assistant. Replace words in brackets with your own names or dates.
+These are requests for the **skills**. Replace words in brackets with your own names or dates.
 
 | Task | Skill | Draft prompt |
 |---|---|---|
@@ -128,6 +117,10 @@ This requires an agent with access to that folder. A cloud agent may use a diffe
 Links such as `[[Alex Example]]` and `[[Example Project]]` connect related notes. In Obsidian, these `[[wikilinks]]` let you follow connections between people, projects, meetings, and interactions. Together, the linked notes form a knowledge graph: a record of both the information and how it connects.
 
 The vault will contain people, organizations, projects, meetings, interactions, and review pages. An optional local search index can be rebuilt from those notes. It will not be the only copy of your information.
+
+## Can I backup or archive this info?
+
+Yes, this is stored in an Obsidian knowledge graph as simple, readable txt files. You can copy or even edit. Do be mindful to not edit anything inside of double brackets as those are internal links.
 
 ## What dates did it read?
 
