@@ -31,13 +31,16 @@ Download these 2 files:
 
 Ask your local agent (Copilot, Claude, etc):
 
-'''Create two skills from these two files: `bzcrm-ingest` and `bzcrm-query`. Use them for all bzCRM requests in this chat and when I ask about bzCRM.
-
+'''
+Create two skills from these two files: `bzcrm-ingest` and `bzcrm-query`. Use them for all bzCRM requests in this chat and when I ask about bzCRM.
+'''
 
 ### 3. Run a quick import test (7 complete days)
 
 Once step 2 has completed suggessfully:
-'''Run a quick bzCRM test to check that everything needed is connected. Read the past seven complete days of Outlook and Teams activity. Save the notes and show the results for my review.
+'''
+Run a quick bzCRM test to check that everything needed is connected. Read the past seven complete days of Outlook and Teams activity. Save the notes and show the results for my review.
+'''
 
 Answer any setup questions from the agent such as mailbox, Teams scope, timezone, and notes folder.
 
@@ -45,11 +48,15 @@ Answer any setup questions from the agent such as mailbox, Teams scope, timezone
 
 Ask the agent:
 
-'''Show the test results and anything missing.
+'''
+Show the test results and anything missing.
+'''
 
 Then ask the agent:
 
-'''Use my bzCRM notes from the quick test. Show up to three people I worked with, what we worked on, and any open follow-ups. Link to the notes.
+'''
+Use my bzCRM notes from the quick test. Show up to three people I worked with, what we worked on, and any open follow-ups. Link to the notes.
+'''
 
 Then you should check names, projects, and links. Tell the agent if there is anything to fix.
 
@@ -57,7 +64,9 @@ Then you should check names, projects, and links. Tell the agent if there is any
 
 Then tell the agent:
 
-'''I approve the test. Add the last three months of data. Ingest week by week. Show the dates and wait for my approval before you start.
+'''
+I approve the test. Add the last three months of data. Ingest week by week. Show the dates and wait for my approval before you start.
+'''
 
 Note to user: I ingested 10 years of data and the key is to say week by week so the server doesn't overload.
 
@@ -65,11 +74,15 @@ Note to user: I ingested 10 years of data and the key is to say week by week so 
 
 You can create an automation to update on a regular basis or you can do it manually by saying this:
 
-'''Can you ingest for bzCRM since the last time we ran?
+'''
+Can you ingest for bzCRM since the last time we ran?
+'''
 
 To check date coverage, you can ask:
 
-'''What dates have we ingested for bzCRM?
+'''
+What dates have we ingested for bzCRM?
+'''
 
 The log is saved in `00-Dashboard/ingestion-log.md`.
 
