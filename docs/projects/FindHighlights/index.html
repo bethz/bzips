@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="bz FindHighlights: a draft skill that finds sourced highlights of a partner or customer relationship from Outlook and Teams.">
+  <title>bz FindHighlights - BZiPS</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script src="../../assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="shell">
+    <a class="brand" href="../../">BZiPS</a>
+    <nav aria-label="Main navigation">
+      <a href="https://www.bethz.com">BethZ.com</a>
+      <a href="https://github.com/bethz/bzips">GitHub</a>
+      <a href="https://github.com/bethz/bzips/blob/main/CONTRIBUTING.md">Contribute</a>
+    </nav>
+  </header>
+  <main id="main" class="shell">
+    <section class="hero">
+      <p><a href="../../">&larr; All projects</a></p>
+      <span class="badge">Draft</span>
+      <h1>bz FindHighlights</h1>
+      <p class="intro">Every documented highlight of a partner or customer relationship, with dates, status, and sources.</p>
+      <p>FindHighlights reads the Outlook email and Teams activity you choose and returns a sourced report of what each side contributed, what access or insight was provided, and what is still open. <strong>One draft skill is available.</strong> Agent access to Outlook and Teams still needs testing.</p>
+      <a class="button" href="https://github.com/bethz/bzips/blob/main/projects/FindHighlights/README.md">Start FindHighlights</a>
+    </section>
+    <section class="section" aria-labelledby="start-heading">
+      <h2 id="start-heading">Run a first search</h2>
+      <p>Use an agent that can read your own Outlook and Teams. The skill does not add missing access, and the agent must say what it could not read.</p>
+      <ol>
+        <li>Download the <a href="https://github.com/bethz/bzips/blob/main/projects/FindHighlights/skills/findhighlights/SKILL.md">findhighlights skill</a> and ask your agent: &ldquo;Create a skill from this file: findhighlights. Use it whenever I ask for FindHighlights or for highlights of a partner relationship.&rdquo;</li>
+        <li>Ask: &ldquo;Run FindHighlights for [partner name] from [start date]. Search my Outlook and Teams. Show the period, the sources you could and could not read, and every highlight with its date, status, and source link.&rdquo;</li>
+        <li>Check dates, amounts, statuses, and links. Tell the agent what to fix.</li>
+        <li>For a longer period, ask for it week by week so a large mailbox does not overload the agent.</li>
+        <li>Later, ask: &ldquo;Run FindHighlights since the last report for [partner name].&rdquo;</li>
+      </ol>
+    </section>
+    <section class="section" aria-labelledby="covers-heading">
+      <h2 id="covers-heading">What it looks for</h2>
+      <p>Funding and investment, funded technical work, people and technical resources, product team interactions, previews and early access, delivery progress, joint market engagement, and product insights. There is no top-N limit: every supported highlight is returned.</p>
+      <p>Requests, approvals, deliveries, and verified outcomes are labeled separately. Funding is never double counted, and cash, credits, and non-cash resources stay apart. &ldquo;Not found in the searched sources&rdquo; does not mean nothing happened.</p>
+    </section>
+    <section class="section" aria-labelledby="package-heading">
+      <h2 id="package-heading">Prompts and skill</h2>
+      <p>The README lists draft prompts for a first search, a long period, since-last-report updates, one workstream, and a shareable prompt for partner contacts.</p>
+      <p><a href="https://github.com/bethz/bzips/blob/main/projects/FindHighlights/skills/findhighlights/SKILL.md">FindHighlights (findhighlights)</a> searches the chosen sources in weekly batches and returns a project-level report with a coverage log and a conflicting-evidence table when sources disagree. It only searches. It does not send messages or save notes unless you ask.</p>
+      <p><a href="https://github.com/bethz/bzips/blob/main/projects/FindHighlights/README.md">Read the README</a></p>
+    </section>
+  </main>
+  <footer class="shell">
+    <p>bz &middot; FindHighlights &middot; BZiPS &middot; <a href="https://github.com/bethz/bzips/blob/main/LICENSE">MIT License</a></p>
+  </footer>
+</body>
+</html>

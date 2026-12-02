@@ -6,7 +6,7 @@ Contributions are welcome through issues and pull requests. You do not need dire
 
 1. For a new project or substantial change, open an issue describing the audience, purpose, and required tools.
 2. Fork this repository and create a branch for your change.
-3. Keep each project under `projects/<project-name>/`, using lowercase, hyphenated folder names.
+3. Keep each project under `projects/<ProjectName>/`. Use a short, clear folder name with no spaces. Match the same name under `docs/projects/`, because the website is case-sensitive.
 4. Update the project documentation and any corresponding website content under `docs/`.
 5. Open a pull request describing the change, its intended users, and what you actually tested.
 
