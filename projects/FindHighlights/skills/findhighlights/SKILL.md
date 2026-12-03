@@ -62,15 +62,15 @@ Use when the user asks for FindHighlights, highlights or accomplishments of a pa
 
 Return **all** distinct evidence-backed highlights, with no top-N limit. Start with the exact period, scope, sources searched, and coverage limits. Then:
 
-| Project | What each side provided and the outcome | Funding / credits | Reference links |
-|---|---|---|---|
+| Project | What each side provided and the outcome | Date | Funding / credits | Reference links |
+|---|---|---|---|---|
 
 - Combine related items under one project, but keep each distinct highlight, funding item, product interaction, insight, and preview milestone visible. Use extra rows or subsections instead of shortening. If long, continue in labeled parts.
 - Give every item a date, status, and source. Show outcome uncertainty.
 - Keep requests, proposals, and blockers in clearly labeled sections, not mixed into accomplishments.
 - Add a conflicting-evidence table when needed:
 
-| Item | Earlier statement / date / source | Conflicting or newer statement / date / source | Resolution or verification needed |
+| Item | Earlier statement / Date / Source | Conflicting or newer statement / date / source | Resolution or verification needed |
 |---|---|---|---|
 
 - Finish with missing information, open issues, and who can verify them (only where the evidence supports naming someone). In since-last-report mode, separate new issues from carried-forward ones that were not rechecked.
