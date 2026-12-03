@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="bzOffer: a draft skill for comparing job offers across cash, equity, benefits, taxes, timing, forfeiture, and risk.">
+  <title>bzOffer - BZiPS</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script src="../../assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="shell">
+    <a class="brand" href="../../">BZiPS</a>
+    <nav aria-label="Main navigation">
+      <a href="https://www.bethz.com">BethZ.com</a>
+      <a href="https://github.com/bethz/bzips">GitHub</a>
+      <a href="https://github.com/bethz/bzips/blob/main/CONTRIBUTING.md">Contribute</a>
+    </nav>
+  </header>
+  <main id="main" class="shell">
+    <section class="hero">
+      <p><a href="../../">&larr; All projects</a></p>
+      <span class="badge">Draft</span>
+      <h1>bzOffer</h1>
+      <p class="intro">Compare a new role with your current job across cash, equity, benefits, timing, forfeiture, and risk.</p>
+      <p>A friend was evaluating a new role and asked me to help them understand if it was a good offer. <strong>bzOffer turns that question into a repeatable financial model.</strong></p>
+      <a class="button" href="https://github.com/bethz/bzips/blob/main/projects/bzOffer/README.md">Start bzOffer</a>
+    </section>
+    <section class="section" aria-labelledby="start-heading">
+      <h2 id="start-heading">Evaluate the package</h2>
+      <p>Give your agent the current compensation package and the proposed offer. Use redacted documents when possible. The skill asks for missing terms rather than inventing them.</p>
+      <ol>
+        <li>Download the <a href="https://github.com/bethz/bzips/blob/main/projects/bzOffer/skills/job-offer-evaluator/SKILL.md">job-offer-evaluator skill</a>.</li>
+        <li>Ask: &ldquo;Create a skill from this file: job-offer-evaluator. Use it whenever I ask you to evaluate or negotiate a job offer financially.&rdquo;</li>
+        <li>Ask: &ldquo;Compare my current role with this offer. Show guaranteed cash, likely compensation, equity risk, forfeited compensation, benefits, one-, three-, and four-year scenarios, and the best negotiation asks.&rdquo;</li>
+        <li>Review assumptions for bonus, stock price, private-company liquidity, healthcare use, tenure, and taxes.</li>
+        <li>Ask for a prioritized negotiation plan built from the financial gaps.</li>
+      </ol>
+    </section>
+    <section class="section" aria-labelledby="covers-heading">
+      <h2 id="covers-heading">More than total compensation</h2>
+      <p>bzOffer separates guaranteed cash from probable compensation, public equity, illiquid private equity, and benefits. It builds year-by-year vesting schedules and includes what the person gives up by leaving.</p>
+      <p>The model covers base pay, bonus, signing and retention cash, commission, RSUs, options, ESPP, private equity, 401(k) or pension, health costs, leave, insurance, relocation, and practical perks. It reports downside, base, upside, and zero-equity cases.</p>
+    </section>
+    <section class="section" aria-labelledby="package-heading">
+      <h2 id="package-heading">Prompts and skill</h2>
+      <p>The README includes prompts for a full comparison, private- and public-company equity, benefits, negotiation, and an early quick screen.</p>
+      <p><a href="https://github.com/bethz/bzips/blob/main/projects/bzOffer/skills/job-offer-evaluator/SKILL.md">job-offer-evaluator</a> provides the workflow. The <a href="https://github.com/bethz/bzips/blob/main/projects/bzOffer/METHODOLOGY.md">methodology</a> explains the calculations, scenarios, equity treatment, and research basis.</p>
+      <p>Important: this is decision support, not personal tax, legal, employment, or investment advice.</p>
+    </section>
+  </main>
+  <footer class="shell">
+    <p>bz &middot; bzOffer &middot; BZiPS &middot; <a href="https://github.com/bethz/bzips/blob/main/LICENSE">MIT License</a></p>
+  </footer>
+</body>
+</html>

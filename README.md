@@ -12,8 +12,9 @@ BZiPS is a public library of prompts, skills, templates, and guides. Each projec
 |---|---|---|
 | [bzCRM](projects/bzcrm/) | People, contact details, projects, and project arcs supported by linked Outlook and Teams evidence | Draft |
 | [bz FindHighlights](projects/FindHighlights/) | Sourced highlights of a partner or customer relationship from Outlook and Teams, including funding, access, and product insights | Draft |
+| [bzOffer](projects/bzOffer/) | Financial job-offer comparison across cash, equity, benefits, forfeitures, timing, and risk | Draft |
 
-The repository contains two draft bzCRM skills, prompts, and a setup guide. Live imports and agent-specific access still need testing.
+The repository contains draft skills, prompts, setup guidance, and reusable evaluation methods across its projects. Agent-specific access and country-specific rules still need checking where relevant.
 
 ## What each project will include
 
