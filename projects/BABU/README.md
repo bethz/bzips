@@ -6,30 +6,41 @@ BABU is a growth tool, not a performance score. It grounds coaching in the speak
 
 **BZiPS project page:** https://www.bethz.com/bzips/projects/BABU/  
 **Standalone repository:** https://github.com/bethz/BABU  
-**Skill:** [`SKILL.md`](SKILL.md)  
+**Skill:** [`SKILL.md`](SKILL.md) · [Download as `SKILL.txt`](https://github.com/bethz/bzips/raw/refs/heads/main/projects/BABU/SKILL.txt)
 **Sample report:** [`examples/sample-report.md`](examples/sample-report.md)
 
 ## Start Here
 
-You do not need Git or a cloned repository to use BABU. Download [`SKILL.md`](SKILL.md), attach it to your agent, and tell your agent to:
+You do not need Git or a cloned repository to use BABU. Use the plain-text [downloadable `SKILL.txt`](https://github.com/bethz/bzips/raw/refs/heads/main/projects/BABU/SKILL.txt). Tell your agent:
 
 ```text
-Set up BABU from the attached SKILL.md as my communication-coaching skill. Install it in the skill location you support so it is available in future chats. Use BABU when I ask for communication feedback, meeting coaching, executive-presence evaluation, or a BABU report. Follow the skill's transcript authorization, evidence, uncertainty, and privacy rules. If you cannot install a persistent skill, explain how I can do that and use the attached file in this conversation.
+Download the BABU skill from this URL:
+https://github.com/bethz/bzips/raw/refs/heads/main/projects/BABU/SKILL.txt
+
+Save it in a local folder that you can access, name it SKILL.md, and tell me the full local path. If you cannot download files or save to local storage, tell me so; do not claim the file was saved.
 ```
 
-After setup, tell your agent to try BABU:
+### Use the local skill file
+
+After the agent gives you the full path, tell it:
+
+```text
+Use the local BABU skill file at [paste the full local path from the previous step]. Read it and install it in the skill folder supported by your agent as babu/SKILL.md, so it is available in future chats. Use BABU when I ask for communication feedback, meeting coaching, executive-presence evaluation, or a BABU report. Follow its transcript authorization, evidence, uncertainty, and privacy rules. If you cannot install a persistent skill, load and use this file for the current conversation and tell me how to make it persistent.
+```
+
+### Try BABU
 
 ```text
 Run BABU on my last two weeks of meetings. Use only transcripts I am authorized to access. If you cannot access them, ask me to provide transcripts rather than reconstructing dialogue. Pull at least three meetings across different contexts, cite the meeting and date for every quote, and give me the complete report with reframes and practice assignments.
 ```
 
-If you only want to use BABU in the current conversation, attach `SKILL.md` and tell your agent:
+For one conversation only, download or attach the skill and tell your agent:
 
 ```text
-Follow the attached SKILL.md as BABU for this conversation. Use it whenever I ask for communication coaching, meeting feedback, executive-presence evaluation, or a BABU report.
+Use the BABU skill file I provided for this conversation. Follow it whenever I ask for communication coaching, meeting feedback, executive-presence evaluation, or a BABU report.
 ```
 
-If the agent does not recognize a newly installed skill immediately, start a fresh session. Skill installation and transcript access differ by agent.
+Agent support for downloading files, local storage, and persistent skills differs. If the agent cannot download or save the file, use the `SKILL.txt` download link above and attach the downloaded file. If it does not recognize a newly installed skill immediately, start a fresh session.
 
 If you find BABU useful, please **star the repository** so others can discover it.
 
@@ -112,6 +123,7 @@ You can adapt the report cadence, score scale, transcript source, category defin
 ## Repository contents
 
 - [`SKILL.md`](SKILL.md): installable BABU skill
+- [`SKILL.txt`](SKILL.txt): plain-text download copy of the skill
 - [`examples/sample-report.md`](examples/sample-report.md): fictional example output
 - [`index.html`](index.html): project landing page
 - [`CONTRIBUTING.md`](CONTRIBUTING.md): contribution guide
