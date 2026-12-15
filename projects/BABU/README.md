@@ -25,13 +25,13 @@ Save it in a local folder that you can access, name it SKILL.md, and tell me the
 After the agent gives you the full path, tell it:
 
 ```text
-Use the local BABU skill file at [paste the full local path from the previous step]. Read it and install it in the skill folder supported by your agent as babu/SKILL.md, so it is available in future chats. Use BABU when I ask for communication feedback, meeting coaching, executive-presence evaluation, or a BABU report. Follow its transcript authorization, evidence, uncertainty, and privacy rules. If you cannot install a persistent skill, load and use this file for the current conversation and tell me how to make it persistent.
+Use the local BABU skill file that you just downloaded. Read it and install it in the skill folder supported by your agent as babu/SKILL.md, so it is available in future chats. Use BABU when I ask for communication feedback, meeting coaching, executive-presence evaluation, or a BABU report. Follow its transcript authorization, evidence, uncertainty, and privacy rules. If you cannot install a persistent skill, load and use this file for the current conversation and tell me how to make it persistent.
 ```
 
 ### Try BABU
 
 ```text
-Run BABU on my last two weeks of meetings. Use only transcripts I am authorized to access. If you cannot access them, ask me to provide transcripts rather than reconstructing dialogue. Pull at least three meetings across different contexts, cite the meeting and date for every quote, and give me the complete report with reframes and practice assignments.
+Run BABU on my last week of meetings. Use only transcripts I am authorized to access. If you cannot access them, ask me to provide transcripts rather than reconstructing dialogue. Pull at least three meetings across different contexts, cite the meeting and date for every quote, and give me the complete report with reframes and practice assignments.
 ```
 
 For one conversation only, download or attach the skill and tell your agent:
