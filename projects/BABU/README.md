@@ -11,7 +11,9 @@ BABU is a growth tool, not a performance score. It grounds coaching in the speak
 
 ## Start Here
 
-You do not need Git or a cloned repository to use BABU. Use the plain-text [downloadable `SKILL.txt`](https://github.com/bethz/bzips/raw/refs/heads/main/projects/BABU/SKILL.txt). Tell your agent:
+You do not need Git or a cloned repository to use BABU. Use the plain-text [downloadable `SKILL.txt`](https://github.com/bethz/bzips/raw/refs/heads/main/projects/BABU/SKILL.txt). 
+
+### 1. Tell your agent:
 
 ```text
 Download the BABU skill from this URL:
@@ -20,7 +22,7 @@ https://github.com/bethz/bzips/raw/refs/heads/main/projects/BABU/SKILL.txt
 Save the downloaded file in your supported skills folder as a persistent skill named BABU, using the folder and filename your platform requires (for example, BABU/SKILL.md or babu/SKILL.md). Read and install the local downloaded file, then confirm the skill name and its full local path. Use BABU whenever I ask for communication feedback, meeting coaching, executive-presence evaluation, or a BABU report. Follow its transcript authorization, evidence, uncertainty, and privacy rules. If you cannot download or install a persistent skill, say what you could not do and why; do not claim it was saved or installed.
 ```
 
-### Try BABU
+### 2. Try BABU
 
 ```text
 Run BABU on my last week of meetings. Use only transcripts I am authorized to access. If you cannot access them, ask me to provide transcripts rather than reconstructing dialogue. Pull at least three meetings across different contexts, cite the meeting and date for every quote, and give me the complete report with reframes and practice assignments.
