@@ -1,6 +1,6 @@
 # BABU — Be A Better yoU
 
-A communication coaching skill for AI assistants that evaluates speaking patterns, executive presence, influence, and behavioral habits from authorized meeting transcripts.
+A communication coaching skill for AI assistants that evaluates your speaking patterns, executive presence, influence, and behavioral habits from authorized meeting transcripts.
 
 BABU is a growth tool, not a performance score. It grounds coaching in the speaker's own words, celebrates strengths, and gives specific reframes to practice.
 
@@ -30,22 +30,15 @@ Save the downloaded file in your supported skills folder as a persistent skill n
 Run BABU on my last week of meetings. Use only transcripts I am authorized to access. If you cannot access them, ask me to provide transcripts rather than reconstructing dialogue. Pull at least three meetings across different contexts, cite the meeting and date for every quote, and give me the complete report with reframes and practice assignments.
 ```
 
-For one conversation only, download or attach the skill and tell your agent:
-
-```text
-Use the BABU skill file I provided for this conversation. Follow it whenever I ask for communication coaching, meeting feedback, executive-presence evaluation, or a BABU report.
-```
-
 Agent support for downloading files, local storage, and persistent skills differs. If the agent cannot download or install the skill, use the `SKILL.txt` download link above and attach the downloaded file. If it does not recognize a newly installed skill immediately, start a fresh session.
 
-If you find BABU useful, please **star the repository** so others can discover it.
 
 ## Please Star It — If You Can
 
-Downloading `SKILL.md` is enough to get started and ask your agent to use it.
-If you like it, please log into Github and put a star on it so I know someone liked it.
-If you have feedback, please provide that too.
 
+If you find BABU useful, please **star the repository** so others can discover it.
+
+If you have feedback, please provide that too.
 
 
 ## Requirements
