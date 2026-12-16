@@ -1,5 +1,9 @@
 # BABU — Be A Better yoU
 
+<p align="center">
+  <img src="babu-mascot.svg" alt="BABU mascot" width="180">
+</p>
+
 A communication coaching skill for AI assistants that evaluates your speaking patterns, executive presence, influence, and behavioral habits from authorized meeting transcripts.
 
 BABU is a growth tool, not a performance score. It grounds coaching in the speaker's own words, celebrates strengths, and gives specific reframes to practice.
