@@ -61,7 +61,7 @@ BABU does not add access to meeting data. If transcripts are unavailable, the as
 8. Audience Calibration
 9. Behavioral Awareness
 
-It also performs a 13-pattern behavioral scan, tracks progress over time, and creates a mandatory “What I Say / What I Could Say” reframe table.
+It also performs more than a dozen pattern behavioral scan, tracks progress over time, and creates a mandatory “What I Say / What I Could Say” reframe table.
 
 ## More ways to try it
 
